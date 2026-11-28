@@ -1,0 +1,6 @@
+{
+  "name": "VeloMask Studio",
+  "description": "Custom 3D printed balaclava and face mask studio with AI-assisted 360-degree photo wrap mapping and live WebGL inspection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
